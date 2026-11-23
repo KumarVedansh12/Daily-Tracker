@@ -80,6 +80,7 @@ Create a deployable web application without frameworks
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0046-permutations) |
+| [0053-maximum-subarray](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0073-set-matrix-zeroes) |
@@ -461,6 +462,7 @@ Create a deployable web application without frameworks
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -497,6 +499,7 @@ Create a deployable web application without frameworks
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0152-maximum-product-subarray) |
