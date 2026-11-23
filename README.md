@@ -89,6 +89,7 @@ Create a deployable web application without frameworks
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0162-find-peak-element) |
@@ -498,6 +499,7 @@ Create a deployable web application without frameworks
 | [0022-generate-parentheses](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0022-generate-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0152-maximum-product-subarray](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0152-maximum-product-subarray) |
 | [0646-maximum-length-of-pair-chain](https://github.com/KumarVedansh12/Daily-Tracker/tree/master/0646-maximum-length-of-pair-chain) |
 ## Interactive
 |  |
